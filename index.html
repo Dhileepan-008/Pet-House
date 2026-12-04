@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetHouse - Find Your Forever Friend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🐾 PetHouse</h2>
+        <nav>
+            
+<nav>
+    <a href="#home">Home</a>
+    <a href="#pets">Our Pets</a>
+    <a href="#about">About Us</a>
+    <a href="#why">Why Us</a>
+    <a href="#testimonials">Stories</a>
+    <a href="#contact">Contact</a>
+    <a href="#adopt">Adopt</a>
+</nav>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Find Your New Best Friend!</h1>
+        <p>Give a lovely pet a safe and happy home.</p>
+        <a href="#pets" class="btn">Explore Pets</a>
+    </section>
+
+    <section id="pets">
+        <h1>Meet Our Pets</h1>
+
+        <div class="filters">
+            <select id="typeFilter">
+                <option value="all">All Pets</option>
+                <option value="Dog">Dogs</option>
+                <option value="Cat">Cats</option>
+            </select>
+
+            <select id="ageFilter">
+                <option value="all">Any Age</option>
+                <option value="young">Under 2 Years</option>
+                <option value="adult">2 Years and Above</option>
+            </select>
+
+            <button id="clearFilters">Clear Filters</button>
+        </div>
+
+        <div class="pet-container">
+
+            <div class="pet-card" data-type="Dog" data-age="1">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500" alt="Bruno">
+                <h2>Bruno</h2>
+                <p>Dog | 1 Year</p>
+                <button class="adopt-btn" data-pet="Bruno">Adopt Bruno</button>
+            </div>
+
+            <div class="pet-card" data-type="Cat" data-age="2">
+                <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500" alt="Misty">
+                <h2>Misty</h2>
+                <p>Cat | 2 Years</p>
+                <button class="adopt-btn" data-pet="Misty">Adopt Misty</button>
+            </div>
+
+            <div class="pet-card" data-type="Dog" data-age="3">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500" alt="Max">
+                <h2>Max</h2>
+                <p>Dog | 3 Years</p>
+                <button class="adopt-btn" data-pet="Max">Adopt Max</button>
+            </div>
+
+            <div class="pet-card" data-type="Cat" data-age="1">
+                <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=500" alt="Luna">
+                <h2>Luna</h2>
+                <p>Cat | 1 Year</p>
+                <button class="adopt-btn" data-pet="Luna">Adopt Luna</button>
+            </div>
+
+        </div>
+
+        <p id="emptyMessage" hidden>No pets found!</p>
+    </section>
+
+<!-- About Us Section -->
+<section id="about">
+    <h1>About PetHouse</h1>
+    <p>
+        PetHouse is a platform dedicated to helping
+        homeless pets find loving families.
+        Every pet deserves care, kindness and a home.
+    </p>
+</section>
+
+<!-- Why Choose Us -->
+<section id="why">
+    <h1>Why Choose PetHouse?</h1>
+
+    <div class="features">
+        <div class="feature-card">
+            <h2>❤️ Loving Care</h2>
+            <p>Every pet deserves love and attention.</p>
+        </div>
+
+        <div class="feature-card">
+            <h2>🏡 Safe Adoption</h2>
+            <p>Find a friendly companion for your family.</p>
+        </div>
+
+        <div class="feature-card">
+            <h2>🐾 Happy Pets</h2>
+            <p>Help animals find their forever homes.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+    <h1>Happy Adoption Stories</h1>
+
+    <div class="features">
+        <div class="feature-card">
+            <h2>⭐⭐⭐⭐⭐</h2>
+            <p>"I found my best friend through PetHouse!"</p>
+            <b>- Happy Pet Parent</b>
+        </div>
+
+        <div class="feature-card">
+            <h2>⭐⭐⭐⭐⭐</h2>
+            <p>"A beautiful experience. Easy and simple."</p>
+            <b>- Pet Lover</b>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h1>Contact Us</h1>
+    <p>Email: hello@pethouse.example</p>
+    <p>We would love to hear from you!</p>
+</section>
+
+
+    <section id="adopt">
+        <h1>Adoption Form</h1>
+
+        <form id="adoptionForm">
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+            <input type="email" id="email" placeholder="Enter Your Email" required>
+
+            <select id="chosenPet" required>
+                <option value="">Select a Pet</option>
+                <option>Bruno</option>
+                <option>Misty</option>
+                <option>Max</option>
+                <option>Luna</option>
+            </select>
+
+            <textarea id="reason" placeholder="Why do you want to adopt?" required></textarea>
+
+            <button type="submit">Submit Application</button>
+
+            <p id="message"></p>
+        </form>
+    </section>
+
+    <footer>
+        <h2>🐾 PetHouse</h2>
+        <p>Give every pet a loving home ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

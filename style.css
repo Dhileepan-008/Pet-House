@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f2;
+    color: #333;
+}
+
+header {
+    background-color: #285943;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #dcebdc;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #285943;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.filters {
+    margin: 25px;
+}
+
+select, input, textarea {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.pet-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.pet-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.pet-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pet-card h2 {
+    margin: 12px;
+}
+
+button {
+    background-color: #285943;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173c2b;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+form input, form select, form textarea {
+    margin: 10px 0;
+}
+
+#message {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #285943;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 800px) {
+    .pet-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .pet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+/* Professional Section Styling */
+
+#about {
+    background-color: #e2eee3;
+    padding: 65px 10%;
+}
+
+#about p {
+    max-width: 750px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 5px 18px #00000012;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card h2 {
+    margin-bottom: 15px;
+}
+
+#why {
+    background: #f5f7f2;
+}
+
+#testimonials {
+    background: #e2eee3;
+}
+
+#contact {
+    background: #f5f7f2;
+    line-height: 2;
+}
+
+nav a:hover {
+    color: #f5d49a;
+    transition: 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
